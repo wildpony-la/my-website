@@ -33,10 +33,5 @@ function markActiveLink() {
             link.classList.remove("btn");
             link.classList.add("btnselected");
         }
-
-        // Dropdown aktiver Artikel
-        if (currentPath === linkPath) {
-            link.classList.add("active-dropdown");
-        }
     });
 }
