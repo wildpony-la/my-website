@@ -6,12 +6,17 @@
     /*#f8e8ca;*/
 }
 
+a {
+    color: inherit;
+}
+
+
 /* Reset */
 body {
     margin: 0;
     font-family: 'Helvetica Neue', Arial, sans-serif;
-    background: var(--akzentfarbe);
-    color: var(--hauptfarbe);
+    background: var(--hauptfarbe);
+    color: var(--akzentfarbe);
 }
 
 /* Hero-Bereich */
@@ -206,8 +211,8 @@ body {
 
 /* --- Footer --- */
 footer {
-    background: var(--akzentfarbe);
-    color: var(--hauptfarbe);
+    background: var(--hauptfarbe);
+    color: var(--akzentfarbe);
     text-align: center;
     padding: 1rem 2rem;
     font-size: 0.95rem;
@@ -224,7 +229,7 @@ footer p {
 }
 
 .footer-links a {
-    color: var(--hauptfarbe);
+    color: var(--akzentfarbe);
     text-decoration: none;
     margin: 0 0.5rem;
     transition: color 0.2s ease;
@@ -233,6 +238,144 @@ footer p {
 .footer-links a:hover {
     text-decoration: underline;
 }
+
+/* Blog Inhaltsverzeichnis */
+/* Blog Grid */
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+/* einzelne Kachel */
+.blog-card {
+    display: block;
+    text-decoration: none;
+    background: var(--akzentfarbe);
+    box-shadow: 0 5px 10px #6e6c65;
+    border-radius: 3px;
+    transition: all 0.25s ease;
+}
+
+/* Hover Effekt */
+.blog-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Bild */
+.blog-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    border-radius: 3px;
+}
+
+/* Titel */
+.blog-card h3 {
+    font-size: 18px;
+    font-weight: 500;
+    text-align: center;
+    padding: 20px;
+    color: #333;
+}
+
+/* Blog Seiten */
+.blog-page {
+    max-width: 900px;
+    margin: 0rem auto;
+    padding: 1px 2rem 2rem;
+    line-height: 1.8;
+    font-size: 1.1rem;
+    background: var(--hauptfarbe);
+    color: whitesmoke;
+}
+
+.blog-page h1 {
+    color: var(--akzentfarbe);
+    margin-top: 2rem;
+}
+
+.blog-page h2 {
+    color: var(--akzentfarbe);
+    margin-top: 1.5rem;
+}
+
+.blog-page h4 {
+    color: var(--akzentfarbe);
+    margin-top: 1.5rem;
+    font-size: 1.2rem;
+    font-weight: normal;
+}
+
+.blog-page a {
+    color: var(--textfarbe);
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.blog-page a:hover {
+    color: var(--akzentfarbe);
+    text-decoration: none;
+}
+
+/* Blog Bild + Text Layout */
+.blog-section {
+    display: grid;
+    grid-template-columns: 1fr minmax(350px, 1fr);
+    column-gap: 60px;
+    /* Abstand zwischen Text und Bild */
+    row-gap: 20px;
+    align-items: start;
+    margin: 40px 0;
+}
+
+/* Bild */
+.blog-image {
+    width: 100%;
+}
+
+.blog-image img {
+    width: 90%;
+    height: auto;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .blog-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .blog-section {
+        grid-template-columns: 1fr;
+    }
+
+    .blog-image {
+        order: 2;
+        /* Bild unter Überschrift */
+        margin-bottom: 10px;
+    }
+
+    .blog-text {
+        order: 1;
+    }
+}
+
+
+.blog-text {
+    flex: 2;
+}
+
+.blog-image figcaption {
+    font-size: 0.9rem;
+    color: #fff2c5;
+    margin-top: 6px;
+}
+
 
 /* Für Impressum/Datenschutz-Seiten */
 .content-page {
@@ -243,12 +386,12 @@ footer p {
 }
 
 .content-page h1 {
-    color: var(--hauptfarbe);
+    color: var(--akzentfarbe);
     margin-top: 2rem;
 }
 
 .content-page h2 {
-    color: var(--hauptfarbe);
+    color: var(--akzentfarbe);
     margin-top: 1.5rem;
 }
 

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wildpony Hufpflege – Blog</title>
+
+    <!-- Meta Description -->
+    <meta name="description"
+        content="Mobile Hufpflegerin für Barhufpferde im Bergischen Land und Rhein-Sieg-Kreis. Hufbearbeitung nach NHC, Hufschuhberatung und Barhufumstellung. Termine in Overath, Rösrtah, Lindlar, Much, Lohmar, Neunkirchen-Seelscheid, Troisdorf, Siegburg, Hennef und Umgebung. Laura Gebauer - Wildpony Hufpflege">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="newstyle.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+
+<body>
+    <div id="header-placeholder"></div>
+    <script src="/js/header.js"></script>
+    <script>loadHeader();</script>
+
+    <main class="blog-page">
+        <h1>Blog</h1>
+        <h2>Themen rund um den Pferdehuf</h2>
+        <p>Meiner meiner nach sind die Hufe des Pferdes faszinierend! <br>
+            Deswegen möchte ich hier Wissen über Hufe teilen,
+            das für jeden Pferdebesitzer interessant ist. Unter
+            den domestizierten Pferden gibt es zu viele mit vermeidbaren Hufproblemen. Wenn mehr Pferdemenschen kranke
+            und gesunde Hufe unterscheiden können, werden Probleme früher
+            erkannt und am Ende profitieren die Pferde.
+        </p>
+
+        <div class="blog-grid">
+            <a href="/blog/fallbeispiel-schiefe-hufe.html" class="blog-card">
+                <img src="/blog/images/unsymmetrischer_huf.png"
+                    alt="Vorher-Nachher der Bearbeitung eines schiefen Hufs">
+                <h3>Praxisbeispiel - Bearbeitung unysmmetrischer Hufe</h3>
+            </a>
+            <a href="/blog/strahlfaeule.html" class="blog-card">
+                <img src="/blog/images/extreme_strahlfäule.jpeg" alt="Extreme Strahlfäule">
+                <h3>Strahlfäule erkennen & behandeln</h3>
+            </a>
+            <a href="/blog/barhuf.html" class="blog-card">
+                <img src="/blog/images/barhuf.jpg" alt="Gesunde Barhufe">
+                <h3>Warum ist Barhuf laufen gesünder für ein
+                    Pferd?</h3>
+            </a>
+        </div>
+    </main>
+
+    <!-- Footer Include -->
+    <div id="footer-placeholder"></div>
+    <script>
+        fetch("/footer.html")
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById("footer-placeholder").innerHTML = data;
+            });
+    </script>
+</body>
+
+</html>
